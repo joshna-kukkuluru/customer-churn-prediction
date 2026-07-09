@@ -18,7 +18,7 @@ st.set_page_config(
 # -----------------------------
 API_URL = os.getenv(
     "API_URL",
-    "http://127.0.0.1:5000/predict"
+    "https://customer-churn-api-w701.onrender.com/predict"
 )
 
 # -----------------------------
