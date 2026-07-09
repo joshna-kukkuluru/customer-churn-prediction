@@ -13,6 +13,16 @@ This project predicts whether a customer is likely to **stay** or **churn** base
 The project demonstrates the complete Machine Learning lifecycle—from data preprocessing and model training to API development, user interface creation, Docker containerization, and deployment-ready architecture.
 
 ---
+# 🌐 Live Demo
+
+## Streamlit Dashboard
+https://customer-churn-dashboard-bckl.onrender.com
+
+## Flask API
+https://customer-churn-api-w701.onrender.com
+
+## GitHub Repository
+https://github.com/joshna-kukkuluru/customer-churn-prediction
 
 ## 🎯 Objectives
 
@@ -372,3 +382,21 @@ python -m unittest tests/test_api.py
 ![Flask API](screenshots/api_home.png)
 
 ---
+# 📄 License
+
+This project is licensed under the MIT License.
+
+# 👩‍💻 Developer
+
+**Joshna Kukkuluru**
+
+BCA Data Science
+
+Email:
+josh7775067@gmail.com
+
+GitHub:
+https://github.com/joshna-kukkuluru
+
+LinkedIn:
+www.linkedin.com/in/joshna-kukkuluru
