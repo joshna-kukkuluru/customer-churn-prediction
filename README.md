@@ -350,11 +350,25 @@ python -m unittest tests/test_api.py
 
 # 📸 Project Screenshots
 
-The following screenshots demonstrate different stages of the application.
+## 🏠 Home Dashboard
 
-- Home Dashboard
-- Prediction Result
-- Flask API
-- Docker Container
+![Home Dashboard](screenshots/home.png)
+
+---
+
+## 🎯 Prediction Result
+
+![Prediction Result](screenshots/prediction.png)
+
+---
+
+## 🐳 Docker Container
+
+![Docker Container](screenshots/docker.png)
+
+---
+ ## Flask API
+
+![Flask API](screenshots/api_home.png)
 
 ---
