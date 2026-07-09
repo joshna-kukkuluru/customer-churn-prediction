@@ -29,3 +29,34 @@ Thumbs.db
 build/
 dist/
 *.egg-info/
+
+# Python Cache
+*.pyd
+*.so
+
+# Pytest
+.pytest_cache/
+
+# Coverage Reports
+.coverage
+htmlcov/
+
+# Model Cache
+*.joblib.bak
+
+# IDE
+.idea/
+
+# macOS
+.AppleDouble
+.LSOverride
+
+# Windows
+Desktop.ini
+
+# Temporary Files
+*.tmp
+*.temp
+
+# Python Environment
+.python-version

@@ -1,0 +1,40 @@
+# Virtual Environment
+venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Logs
+*.log
+
+# Environment Variables
+.env
+
+# Git
+.git/
+.gitignore
+
+# VS Code
+.vscode/
+
+# Jupyter Notebook
+notebooks/
+.ipynb_checkpoints/
+
+# Tests
+tests/
+
+# Screenshots
+screenshots/
+
+# Build Files
+build/
+dist/
+*.egg-info/
+
+# OS Files
+.DS_Store
+Thumbs.db
+Desktop.ini
